@@ -42,7 +42,7 @@ title = "JoinSheets"
 прямо на экране в браузере.
 {{< /column >}}
 {{< column >}}
-<span class="feature-title">Обеспечивает сквозную работу</span>
+<span class="feature-title">Сквозной цикл</span>
 Данные приходят и уходят в виде таблиц: импорт из Excel, обработка данных
 в браузере, экспорт обратно в Excel.
 {{< /column >}}
