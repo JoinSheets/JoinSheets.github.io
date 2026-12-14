@@ -2,75 +2,68 @@
 title = "JoinSheets"
 +++
 
-# A browser-only table builder
+# About the Project
 
-Join flat data sources on a key, compute fields, and export the result —
-no server, no install, nothing leaves your machine.
+JoinSheets is a browser-based table builder. It joins flat tables on a key,
+computes fields, and exports the result in table form.
 
-{{< button "/demo/" "Try the demo" >}}
-{{< button "/docs/quick-start/" "Quick Start" >}}
+## Where to Start?
 
-## What it does
-
-{{< grid "3" >}}
-{{< column >}}
-<span class="feature-title">Join flat tables</span>
-
-Combine data sources by key, using set operations — union, subtraction,
-intersection, and more.
-{{< /column >}}
-{{< column >}}
-<span class="feature-title">Parse any data</span>
-
-Text, dates, numbers, booleans, or empty values — typed and validated
-automatically.
-{{< /column >}}
-{{< column >}}
-<span class="feature-title">Compute fields</span>
-
-Aggregation, formulas, and priority-based collision resolution when sources
-disagree.
-{{< /column >}}
-{{< column >}}
-<span class="feature-title">Work the table</span>
-
-Search, sort, group, and filter the joined result, live.
-{{< /column >}}
-{{< column >}}
-<span class="feature-title">End to end</span>
-
-Data comes in and goes out as tables — import from Excel, work the result,
-export back to Excel or CSV.
-{{< /column >}}
-{{< /grid >}}
-
-## Why JoinSheets
-
-- **No server** — download the repository and open `index.html`; that's
-  the whole install.
-- **Your data stays local** — JoinSheets only reads the files you point
-  it at. Nothing is uploaded, nothing is tracked.
-- **Zero build** — no bundler, no package manager, no build step; plain
-  files, runs straight off `file://`.
-- **Open source** — Apache-2.0 licensed, on GitHub for anyone to read,
-  fork, or contribute to.
-
-## Where to go next
-
-New to JoinSheets? Start with the five-step walkthrough, or jump straight
-to the section you need.
+Start with the [Quick Start](https://joinsheets.github.io/docs/quick-start/)
+section, or jump straight to the documentation section you need.
 
 {{< button "/docs/quick-start/" "Quick Start" >}}
 {{< button "/docs/user-guide/" "User Guide" >}}
 {{< button "/docs/cookbook/" "Cookbook" >}}
 {{< button "/docs/developers/" "Developer Docs" >}}
 
-## Open Source
+## What JoinSheets Can Do
 
-JoinSheets is built entirely in the open: every line of code, every design
-decision, every release — all public, all Apache-2.0, from day one. If
-you're curious how it actually works under the hood, or thinking about
-contributing, there's a real path in.
+{{< grid "3" >}}
+{{< column >}}
+<span class="feature-title">Joins tables</span>
+Combines data sources by key using set operations --
+union, subtraction, intersection, and more.
+{{< /column >}}
+{{< column >}}
+<span class="feature-title">Supports types</span>
+Text, dates, numbers, booleans, or empty values -- data is typed,
+validated, and formatted automatically.
+{{< /column >}}
+{{< column >}}
+<span class="feature-title">Computes fields</span>
+Aggregation, formulas, merging data from multiple sources,
+priority-based collision resolution.
+{{< /column >}}
+{{< column >}}
+<span class="feature-title">Works the table</span>
+Search, sort, group, and filter the working slice of data
+right on screen, in the browser.
+{{< /column >}}
+{{< column >}}
+<span class="feature-title">End to end</span>
+Data comes in and goes out as tables: import from Excel,
+process it in the browser, export back to Excel.
+{{< /column >}}
+{{< /grid >}}
+
+## Best Qualities of JoinSheets
+
+- **Simple** -- just download the repository, open `index.html`, and get to work!
+- **Vanilla** -- written in plain JS, no frameworks.
+- **Lightweight** -- no package manager, bundler, build, or install required.
+- **Self-contained** -- no external dependencies or third-party libraries.
+- **Serverless** -- everything runs locally; data never leaves the user's machine.
+- **Cross-platform** -- works in any modern browser, on any operating system.
+- **Safe** -- JoinSheets only reads files -- the source data is never changed.
+- **Private** -- user data is never sent anywhere and is never tracked.
+- **Open** -- the code is open under the Apache-2.0 license: read it, fork it, propose your own changes.
+
+## Join JoinSheets
+
+If you want to dig deeper, or you're thinking about contributing to the
+project -- start with the course
+[**"Boosting JS Project Performance with Rust"**](https://joinsheets.github.io/JoinSheetsRoast/).
 
 {{< block "grid-2" >}}
 {{< column >}}
@@ -78,22 +71,13 @@ contributing, there's a real path in.
 {{< /column >}}
 
 {{< column >}}
-### Boosting JS Project Performance with Rust
+An advanced course for practicing web developers, built on the JoinSheets
+codebase itself. By the end of the course you'll be able to read the
+project's code, understand how it works under the hood, find performance
+bottlenecks with DevTools, and speed up applications using Rust and
+WebAssembly.
 
-An advanced course for practicing web developers, built around this exact
-codebase. Suited to anyone who already has programming experience and
-wants to go deeper: get into the guts of the browser, understand how the
-browser works with memory, learn how to optimize at a low level, and build
-high-performance modules in Rust.
+{{< button "https://joinsheets.github.io/JoinSheetsRoast/" "Start the Course" >}}
 
-By the end of the course you'll be able to read this code, understand how
-it works under the hood, find performance bottlenecks with DevTools, and
-speed up applications using Rust and WebAssembly — the fastest path to
-actually onboarding onto the project.
-
-The course is designed for 10 weeks of self-paced study, with no fixed
-schedule or deadlines. Russian only, for now.
-
-{{< button "https://joinsheets.github.io/JoinSheetsRoast/" "Start the course" >}}
 {{< /column >}}
 {{< /block >}}
